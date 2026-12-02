@@ -1,6 +1,14 @@
 {
-  "latest": "2026-week-11",
+  "latest": "2026-week-12",
   "editions": [
+    {
+      "season": 2026,
+      "week": 12,
+      "key": "2026-week-12",
+      "html": "2026-week-12.html",
+      "pdf": "2026-week-12.pdf",
+      "title": "DOPE Dynasty | Week 12 \u2014 60.70 points. A clear winner."
+    },
     {
       "season": 2026,
       "week": 11,

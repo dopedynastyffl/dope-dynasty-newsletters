@@ -1,6 +1,14 @@
 {
-  "latest": "2026-week-12",
+  "latest": "2026-week-13",
   "editions": [
+    {
+      "season": 2026,
+      "week": 13,
+      "key": "2026-week-13",
+      "html": "2026-week-13.html",
+      "pdf": "2026-week-13.pdf",
+      "title": "DOPE Dynasty | Week 13 \u2014 107.30 points. The big gap."
+    },
     {
       "season": 2026,
       "week": 12,

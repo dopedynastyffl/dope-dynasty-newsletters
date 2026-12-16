@@ -1,6 +1,14 @@
 {
-  "latest": "2026-week-13",
+  "latest": "2026-week-14",
   "editions": [
+    {
+      "season": 2026,
+      "week": 14,
+      "key": "2026-week-14",
+      "html": "2026-week-14.html",
+      "pdf": "2026-week-14.pdf",
+      "title": "DOPE Dynasty | Week 14 \u2014 69.54 points. No photo finish."
+    },
     {
       "season": 2026,
       "week": 13,
